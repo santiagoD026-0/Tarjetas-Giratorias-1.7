@@ -1,0 +1,1 @@
+Tarjetas Giratorias (flip cards) al hacer clic
